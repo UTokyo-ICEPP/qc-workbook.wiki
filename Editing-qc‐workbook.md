@@ -17,7 +17,7 @@ Here are slightly more detailed description of the involved tools:
 
 Jupyter Book compilation can be done locally in a properly set up environment. One can then upload the compiled website data to some web server for tests. Our production website is however compiled on the cloud and hosted on GitHub pages, as described above.
 
-# Setting up the local environment for editing the source
+# Setting up the local environment and editing the source
 
 1. Clone this repository:
 ```
