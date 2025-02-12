@@ -10,7 +10,7 @@ Here are slightly more detailed description of the involved tools:
   - A table of contents file describing the structure of the website
   - Source notebooks
   - A configuration file (which also sets up interactive features)
-* [GitHub Actions](https://docs.github.com/en/actions): Scripts that can be run over a repository on the cloud (server hosted by GitHub). We compile the website (run the jupyterbook command) and publish the website (upload to GitHub pages) in an action automatically triggered by each push to the qc-workbook master branch.
+* [GitHub Actions](https://docs.github.com/en/actions): Scripts that can be run over a repository on the cloud (server hosted by GitHub). We compile the website (run the jupyterbook command) and publish the website (upload to GitHub pages) in an action triggered manually in the repository Actions page.
 * [GitHub Pages](https://pages.github.com): Web hosting service run by GitHub.
 * [Binder](https://mybinder.org): Free JupyterHub hosting service. Users can open and execute Jupyter Notebook files in any GitHub repository through MyBinder.
 * [Thebe](https://thebe.readthedocs.io/en/stable/): Engine for executable web pages. Our Jupyter Book website uses Thebe with MyBinder.org as the compute backend to provide the interactive feature.
@@ -43,4 +43,7 @@ pip install -r qc-workbook/build-runner/requirements.txt
 3. Start jupyter lab and edit the notebooks:
 The notebook files are under `source/ja` and `source/en` directories (for Japanese and English versions, respectively). Right-click on the file you want to edit, and select `Open With > Notebook` to display the Markdown file as a Jupyter notebook. To create a new Markdown notebook, open the Launcher tab (the big "+" button on top of the file explorer side bar) and select MyST Markdown at the bottom (under the heading "Jupytext").
 
-Commit and push the files as necessary. We allow direct pushes to the UTokyo-ICEPP original repo, but bare in mind that all pushes trigger a site rebuild and your updates will be visible on the public website within a few minutes.
+Commit and push the files as necessary. We allow direct pushes to the UTokyo-ICEPP original repo.
+
+4. Compile and publish the updates:
+Go to the ["publish" action](https://github.com/UTokyo-ICEPP/qc-workbook/actions/workflows/publish.yml) in the Actions tab and click the Run workflow button. Select the master branch. Check the workflow status in the same page. If all goes well, your updates will be visible on the public website within a few minutes. 
