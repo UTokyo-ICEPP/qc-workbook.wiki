@@ -41,6 +41,9 @@ pip install -r qc-workbook/build-runner/requirements.txt
 ```
 
 3. Start jupyter lab and edit the notebooks:
+```
+jupyter lab
+```
 The notebook files are under `source/ja` and `source/en` directories (for Japanese and English versions, respectively). Right-click on the file you want to edit, and select `Open With > Notebook` to display the Markdown file as a Jupyter notebook. To create a new Markdown notebook, open the Launcher tab (the big "+" button on top of the file explorer side bar) and select MyST Markdown at the bottom (under the heading "Jupytext").
 
 Commit and push the files as necessary. We allow direct pushes to the UTokyo-ICEPP original repo.
